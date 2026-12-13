@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unicode Plane Explorer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">Unicode explorer</p>
+        <h1>Choose a Unicode plane</h1>
+        <p class="intro">
+          Select one of the 16 boxes to display every code point in that plane.
+        </p>
+      </header>
+
+      <section aria-labelledby="planes-heading">
+        <h2 id="planes-heading" class="visually-hidden">Unicode planes</h2>
+        <div id="plane-grid" class="plane-grid"></div>
+      </section>
+
+      <section id="character-section" class="character-section" aria-labelledby="plane-title">
+        <div class="character-header">
+          <div>
+            <p id="plane-label" class="eyebrow">Selected plane</p>
+            <h2 id="plane-title">Plane 0</h2>
+            <p id="plane-range" class="range"></p>
+          </div>
+          <p id="render-status" class="status" aria-live="polite"></p>
+        </div>
+        <div id="character-grid" class="character-grid"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
