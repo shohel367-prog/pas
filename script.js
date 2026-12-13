@@ -1,6 +1,6 @@
 "use strict";
 
-const PLANE_COUNT = 16;
+const PLANE_COUNT = 17;
 const CHARACTERS_PER_PLANE = 0x10000;
 const CHUNK_SIZE = 4096;
 
